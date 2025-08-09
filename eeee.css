@@ -1,0 +1,338 @@
+*{
+    padding: 0;
+    margin:0;
+  }
+  p{
+    font-size: 13px;
+
+  }
+  li{
+margin-left: 10px;
+margin-right: 10px;
+list-style: none;
+           display: inline-block;
+           /* font-size: 15px; */
+           color:rgb(37, 33, 33);
+           cursor:pointer;
+
+  }
+#head {
+  font: bold 20px Arial;
+}
+#head2{
+  font-size: 10px;
+  margin-left: 25px;
+}
+ul{
+     /* list-style: none; */
+     padding:  15px;
+        
+}
+ul li:first-child{
+  margin-right: 40px;
+}
+#three{
+margin-left: 650px;
+}
+
+#onee:hover{
+           color:rgb(237, 100, 100);
+           /* cursor:pointer; */
+       }
+       #onee:active{
+           color:magenta;
+       }
+#five{
+  /* text-align: red; */
+  color: white;
+  border: 2px solid black;
+  background-color: black;
+  padding: 2px;
+}
+h2{
+            text-align: center;
+margin-top: 20px;
+font-size: 60px;
+}
+#paragaf{
+    text-align: center;
+    font-size: 13px;
+margin-top: 10px;
+}
+#six{
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 25%;
+    background-color: #06945b;
+    width: 200px;
+    height: 20px;
+    margin: auto;
+    margin-top: 30px;
+    padding: 20px;
+}
+#sven{
+     text-align: center;
+    font-size: 13px;
+margin-top: 15px;
+}
+img {
+  display: block;
+  margin: 0 auto;
+}
+#eight{
+font-weight: bold;
+font-size: 16px;
+/* margin-left: 300px; */
+}
+#nine{
+  font-size: 11px;
+  /* margin-left: 300px;*/
+}
+#ten li {
+     margin-right: 150px;
+    }
+    #ten{
+
+  margin-left: 300px;
+  margin-top: 80px;
+}
+#eleven{
+  margin-top: 80px;
+
+}
+#twilve{
+  width:200px;
+  /* height: 30px; */
+    border: 2px solid black;
+    border-radius: 35%;
+    background-color:#f1b280;
+text-align: center;
+    padding: 20px;
+margin-top: 30px;
+}
+#thirteen{
+  margin-top: 80px;
+}
+/* *********************** */
+#container {
+      position: relative;
+      width: 1000px;
+      margin: 100px 8px;
+    }
+
+    #box {
+      background-color: #ffcba5;
+      border-radius: 30px;
+      padding: 30px 40px;
+      position: relative;
+      z-index: 1;
+      border: 1px solid black;
+    }
+    .girl {
+      position: absolute;
+      right: -81px;
+      top: -266px;
+      height: 300px;
+      z-index: 2;
+    }
+    /* *********************** */
+    #section2{
+      margin-left: 700px;
+    }
+    #twilve2{
+      width:200px;
+  /* height: 30px; */
+    border: 2px solid black;
+    border-radius: 35%;
+    background-color:
+#68e5a2;
+text-align: center;
+    padding: 20px;
+margin-top: 30px;
+    }
+    #forten{
+      margin-bottom: 28px;
+    }
+    /* ******************************** 2*/
+    #container2 {
+      position: relative;
+      width: 1000px;
+      margin: 100px 8px;
+      margin-left: 300px;
+
+    }
+
+    #box2 {
+      background-color:#68e5a2;
+      border-radius: 30px;
+      padding: 30px 40px;
+      position: relative;
+      z-index: 1;
+      border: 1px solid black;
+      text-align: right;
+    }
+    #girl2 {
+      position: absolute;
+      right: 700px;
+      top: -263px;
+      height: 300px;
+      z-index: 2;
+    }
+    #fifty{
+      /* text-align:2000px; */
+      margin-left: 300px;
+      font-size: large;
+    }
+    /* **********************************3 */
+    #twilve3{
+  width:200px;
+  /* height: 30px; */
+    border: 2px solid black;
+    border-radius: 35%;
+    background-color:#395be0;
+text-align: center;
+    padding: 20px;
+margin-top: 30px;
+}
+    #container3 {
+      position: relative;
+      width: 1000px;
+      margin: 100px 8px;
+    }
+
+    #box3 {
+      background-color:#395be0;
+      border-radius: 30px;
+      padding: 30px 40px;
+      position: relative;
+      z-index: 1;
+      border: 1px solid black;
+    }
+    #girl3 {
+      position: absolute;
+      right: -90px;
+      top: -246px;
+      height: 300px;
+      z-index: 2;
+    }
+    /* *************************responsev************************** */
+    /* ==================== Responsive Design ==================== */
+
+/* الموبايل */
+@media screen and (max-width: 768px) {
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+    margin: 0;
+  }
+
+  #three {
+    margin-left: 0 !important;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  li {
+    display: block;
+    margin: 5px 10px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 24px;
+    padding: 0 10px;
+    text-align: center;
+  }
+
+  #paragaf {
+    font-size: 14px;
+    padding: 0 15px;
+    text-align: center;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+  }
+
+  #ten {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  #ten ul {
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #ten li {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+
+  #container,
+  #container2,
+  #container3 {
+    width: 95%;
+    margin: 20px auto;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .girl,
+  #girl2,
+  #girl3 {
+    position: static;
+    max-width: 80%;
+    height: auto;
+    margin: 20px auto;
+  }
+
+  #box,
+  #box2,
+  #box3 {
+    padding: 10px;
+  }
+
+  #section2 {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  #thirteen {
+    margin-top: 40px;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* التابلت */
+@media screen and (max-width: 1024px) and (min-width: 769px) {
+
+  #three {
+    margin-left: 50px !important;
+  }
+
+  #container,
+  #container2,
+  #container3 {
+    width: 90%;
+    margin: 40px auto;
+  }
+
+  .girl,
+  #girl2,
+  #girl3 {
+    max-width: 60%;
+    height: auto;
+  }
+}
